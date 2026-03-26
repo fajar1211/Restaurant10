@@ -1,5 +1,5 @@
 import ScrollReveal from "@/components/ScrollReveal";
-import galleryRicefield from "@/assets/gallery-ricefield.jpg";
+import restaurantExterior from "@/assets/restaurant-exterior.jpg";
 import restaurantNight from "@/assets/restaurant-night.jpg";
 import galleryAmbiance from "@/assets/gallery-ambiance.jpg";
 
