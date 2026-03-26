@@ -17,8 +17,8 @@ const Index = () => {
       <section className="relative h-screen w-full overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src={heroImage}
-            alt="Golden hour rice paddies with traditional Borneo pavilion"
+            src={restaurantExterior}
+            alt="Kampung Connective Rawit exterior with mountain and pond view"
             className="w-full h-full object-cover"
             width={1920}
             height={1080}
