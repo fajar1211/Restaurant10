@@ -9,7 +9,7 @@ const Footer = () => {
           {/* Brand */}
           <div className="space-y-4">
             <h3 className="font-display text-2xl font-semibold">
-              Kampung <span className="text-gold">Rawit</span>
+              Kampung <span className="text-gold italic">Connective</span> Rawit
             </h3>
             <p className="text-primary-foreground/70 text-sm font-body leading-relaxed">
               Where Village Nature Meets Perfection. A premium reimagining of Singkawang's legendary rice-field village heritage.

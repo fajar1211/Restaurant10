@@ -18,7 +18,7 @@ const SignatureBeverages = () => {
     <main className="pt-20">
       {/* Hero */}
       <section className="relative h-[50vh] overflow-hidden">
-        <img src={heroImage} alt="Rice fields" className="w-full h-full object-cover" />
+        <img src={restaurantNight} alt="Kampung Connective Rawit at night" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-foreground/50" />
         <div className="absolute inset-0 flex items-center justify-center text-center">
           <div>

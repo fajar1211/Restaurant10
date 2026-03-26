@@ -134,7 +134,7 @@ const Index = () => {
 
       {/* CTA section */}
       <section className="relative h-[60vh] overflow-hidden">
-        <img src={restaurantExterior} alt="Kampung Connective Rawit exterior" className="w-full h-full object-cover" loading="lazy" />
+        <img src={restaurantNight} alt="Kampung Connective Rawit at night" className="w-full h-full object-cover" loading="lazy" />
         <div className="absolute inset-0 bg-foreground/50" />
         <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
           <ScrollReveal>
