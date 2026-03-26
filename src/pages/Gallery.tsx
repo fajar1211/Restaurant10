@@ -33,7 +33,7 @@ const Gallery = () => {
     <main className="pt-20">
       {/* Hero */}
       <section className="relative h-[50vh] overflow-hidden">
-        <img src={ambianceImage} alt="Gallery ambiance" className="w-full h-full object-cover" />
+        <img src={restaurantExterior} alt="Kampung Connective Rawit exterior" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-foreground/50" />
         <div className="absolute inset-0 flex items-center justify-center text-center">
           <div>

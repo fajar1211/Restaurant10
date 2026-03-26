@@ -1,6 +1,6 @@
 import ScrollReveal from "@/components/ScrollReveal";
 import { motion } from "framer-motion";
-import heroImage from "@/assets/hero-ricefield.jpg";
+import restaurantNight from "@/assets/restaurant-night.jpg";
 
 const beverages = [
   { name: "Ice Lemon Tea", desc: "Refreshing black tea with freshly squeezed lemon and natural sweetener", price: "IDR 18,000", ingredients: "Black tea, fresh lemon, cane sugar" },
@@ -18,7 +18,7 @@ const SignatureBeverages = () => {
     <main className="pt-20">
       {/* Hero */}
       <section className="relative h-[50vh] overflow-hidden">
-        <img src={heroImage} alt="Rice fields" className="w-full h-full object-cover" />
+        <img src={restaurantNight} alt="Kampung Connective Rawit at night" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-foreground/50" />
         <div className="absolute inset-0 flex items-center justify-center text-center">
           <div>

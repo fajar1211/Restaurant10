@@ -1,5 +1,5 @@
 import ScrollReveal from "@/components/ScrollReveal";
-import galleryRicefield from "@/assets/gallery-ricefield.jpg";
+import restaurantExterior from "@/assets/restaurant-exterior.jpg";
 import restaurantNight from "@/assets/restaurant-night.jpg";
 import galleryAmbiance from "@/assets/gallery-ambiance.jpg";
 
@@ -8,7 +8,7 @@ const OurStory = () => {
     <main className="pt-20">
       {/* Hero */}
       <section className="relative h-[70vh] overflow-hidden">
-        <img src={galleryRicefield} alt="Misty rice fields at dawn" className="w-full h-full object-cover" />
+        <img src={restaurantNight} alt="Kampung Connective Rawit exterior at night" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-foreground/40" />
         <div className="absolute inset-0 flex items-center justify-center text-center px-6">
           <div>

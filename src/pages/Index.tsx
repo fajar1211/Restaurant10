@@ -8,6 +8,7 @@ import interiorImage from "@/assets/gallery-interior.jpg";
 import menu1 from "@/assets/menu1.jpeg";
 import menu4 from "@/assets/menu4.jpeg";
 import restaurantExterior from "@/assets/restaurant-exterior.jpg";
+import restaurantNight from "@/assets/restaurant-night.jpg";
 
 const Index = () => {
   return (
@@ -16,8 +17,8 @@ const Index = () => {
       <section className="relative h-screen w-full overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src={heroImage}
-            alt="Golden hour rice paddies with traditional Borneo pavilion"
+            src={restaurantExterior}
+            alt="Kampung Connective Rawit exterior with mountain and pond view"
             className="w-full h-full object-cover"
             width={1920}
             height={1080}
@@ -133,7 +134,7 @@ const Index = () => {
 
       {/* CTA section */}
       <section className="relative h-[60vh] overflow-hidden">
-        <img src={restaurantExterior} alt="Kampung Connective Rawit exterior" className="w-full h-full object-cover" loading="lazy" />
+        <img src={restaurantNight} alt="Kampung Connective Rawit at night" className="w-full h-full object-cover" loading="lazy" />
         <div className="absolute inset-0 bg-foreground/50" />
         <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
           <ScrollReveal>

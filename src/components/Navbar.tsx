@@ -45,7 +45,7 @@ const Navbar = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2">
             <span className="font-display text-2xl font-semibold text-foreground">
-              Kampung <span className="text-gold">Rawit</span>
+              Kampung <span className="text-gold italic">Connective</span> Rawit
             </span>
           </Link>
 

@@ -9,7 +9,7 @@ import menu5 from "@/assets/menu5.jpeg";
 import menu6 from "@/assets/menu6.jpeg";
 import menu7 from "@/assets/menu7.jpeg";
 import menu8 from "@/assets/menu8.jpeg";
-import heroImage from "@/assets/hero-ricefield.jpg";
+import restaurantExterior from "@/assets/restaurant-exterior.jpg";
 
 const categories = ["All", "Grilled Specialties", "Village Classics", "Steamed Delicacies", "Sides"];
 
@@ -33,7 +33,7 @@ const SignatureMenu = () => {
     <main className="pt-20">
       {/* Hero */}
       <section className="relative h-[50vh] overflow-hidden">
-        <img src={heroImage} alt="Rice fields" className="w-full h-full object-cover" />
+        <img src={restaurantExterior} alt="Kampung Connective Rawit exterior" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-foreground/50" />
         <div className="absolute inset-0 flex items-center justify-center text-center">
           <div>
