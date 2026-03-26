@@ -9,7 +9,7 @@ import menu5 from "@/assets/menu5.jpeg";
 import menu6 from "@/assets/menu6.jpeg";
 import menu7 from "@/assets/menu7.jpeg";
 import menu8 from "@/assets/menu8.jpeg";
-import heroImage from "@/assets/hero-ricefield.jpg";
+import restaurantExterior from "@/assets/restaurant-exterior.jpg";
 
 const categories = ["All", "Grilled Specialties", "Village Classics", "Steamed Delicacies", "Sides"];
 
