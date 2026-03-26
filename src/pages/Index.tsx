@@ -8,6 +8,7 @@ import interiorImage from "@/assets/gallery-interior.jpg";
 import menu1 from "@/assets/menu1.jpeg";
 import menu4 from "@/assets/menu4.jpeg";
 import restaurantExterior from "@/assets/restaurant-exterior.jpg";
+import restaurantNight from "@/assets/restaurant-night.jpg";
 
 const Index = () => {
   return (
